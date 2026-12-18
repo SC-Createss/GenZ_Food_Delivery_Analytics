@@ -3,6 +3,8 @@ End-to-end Excel data analytics project on Gen-Z food delivery trends, featuring
 
 # Gen-Z Food Delivery Analytics (Excel Dashboard)
 
+![Genz_deashboard](Dashboard/genz_Dashboard.png)
+
 An end-to-end Microsoft Excel data cleaning, PivotTable modeling, and interactive dashboard project analyzing **495 food delivery orders** across delivery apps, cities, food categories, payment methods, delivery times, and customer ratings.
 
 ---
